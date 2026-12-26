@@ -1,4 +1,4 @@
-<a href="https://huxi7.com/"><img src="./assets/window.svg" width="100%" alt="huxi · 呼吸 — A cat watches a train cross the lake. Visit my website."></a>
+<a href="https://huxi7.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/window.svg#still"><img src="./assets/window.svg" width="100%" alt="huxi · 呼吸 — A cat watches a train cross the lake. Visit my website."></picture></a>
 
 <h3 align="center">给思考，留一点空白。</h3>
 

@@ -1,10 +1,10 @@
 <!--
-[INPUT]: 浏览器的配色与动态偏好。
+[INPUT]: 浏览器的配色、动态偏好与 still 片段。
 [OUTPUT]: huxi 的日夜窗景，1800 × 630。
 [POS]: 个人主页首图，字标与插画均为内联路径。
 [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 -->
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1800 630" role="img" aria-labelledby="title desc">
+<svg id="still" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1800 630" role="img" aria-labelledby="title desc">
   <title id="title">huxi · 呼吸</title>
   <desc id="desc">窗边的猫望着湖上的红色列车。风铃的纸签在风里轻轻摇摆。</desc>
   <style>
@@ -53,6 +53,7 @@
       @keyframes glimmer {from {opacity:.52} to {opacity:1}}
       @keyframes float {to {transform:translateX(45px)}}
     }
+    #still:target * {animation-name:none}
   </style>
   <defs>
     <clipPath id="railway"><rect x="384" y="346" width="1016" height="95"/></clipPath>
