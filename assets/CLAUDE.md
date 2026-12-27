@@ -2,9 +2,9 @@ module: assets/
 level: L2
 parent: [../CLAUDE.md](../CLAUDE.md)
 members:
-  window.svg: 日夜窗景与字标，still 片段呈现静态画面。
-  focusdesk-preview.svg: FocusDesk 图标、计时器与柱图。
-  folune-preview.svg: Folune 图标与笔记连线。
-  opensidian-preview.svg: OpenSidian 图标与本地图谱。
+  coast.svg: 海岸首图。列车沿桥行驶，日夜画面共用手写字标。
+  focusdesk-preview.svg: FocusDesk 源码入口，红色计时器插画。
+  folune-preview.svg: Folune 源码入口，笔记本与钢笔插画。
+  opensidian-preview.svg: OpenSidian 源码入口，紫水晶与纸页插画。
 
 [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
